@@ -61,11 +61,12 @@ I'm building a stronger foundation in Python and software engineering, while exp
 
 ---
 
-## 📊 GitHub
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AMALIK8989&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
+![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AMALIK8989&layout=compact&hide_border=true&theme=transparent)
+![Top Languages](./profile/top-languages.svg)
+
 
 ---
 
