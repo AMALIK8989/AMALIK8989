@@ -65,7 +65,7 @@ I'm building a stronger foundation in Python and software engineering, while exp
 
 ![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](./profile/top-languages.svg)
+![Top Languages](./profile/top-langs.svg)
 
 
 ---
